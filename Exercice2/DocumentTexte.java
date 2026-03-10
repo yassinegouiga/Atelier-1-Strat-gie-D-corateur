@@ -1,4 +1,4 @@
-package Atelier2;
+package Exercice2;
 
 public class DocumentTexte extends Document {
     public DocumentTexte(String nom, String contenu) {

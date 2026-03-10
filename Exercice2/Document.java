@@ -1,4 +1,4 @@
-package Atelier2;
+package Exercice2;
 
 public class Document {
      private String nom;
@@ -7,7 +7,7 @@ public class Document {
         this.nom = nom;
         this.contenue = contenue;
      }
-     public void setNom(String nom){
+     public void setNom(String nom){   
            this.nom = nom;
      }
      public void setContenue(String contenue){

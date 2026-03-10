@@ -1,3 +1,4 @@
+package Exercice1;
 public class ContextePrix {
     private StrategieReduction strategieReduction;
     public ContextePrix(StrategieReduction strategieReduction) {

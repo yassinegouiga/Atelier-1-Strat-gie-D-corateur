@@ -1,3 +1,4 @@
+package Exercice1;
 public class ReductionPourcentage implements StrategieReduction {
     private double pourcentage;
     public ReductionPourcentage(double pourcentage) {
@@ -5,6 +6,6 @@ public class ReductionPourcentage implements StrategieReduction {
     }
     @Override
     public double calculerReduction(double prix) {
-        return prix * pourcentage;
+        return prix - (prix * (pourcentage / 100));
     }
 }

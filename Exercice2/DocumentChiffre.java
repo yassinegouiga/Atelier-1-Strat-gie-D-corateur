@@ -1,4 +1,4 @@
-package Atelier2;
+package Exercice2;
 
 public class DocumentChiffre extends DocumentDecorator {
     public DocumentChiffre(Document document) {

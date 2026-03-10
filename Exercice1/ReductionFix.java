@@ -1,3 +1,4 @@
+package Exercice1;
 public class ReductionFix implements StrategieReduction {
     private double montant;
     public ReductionFix(double montant) {

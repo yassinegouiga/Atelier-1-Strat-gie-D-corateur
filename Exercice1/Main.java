@@ -1,3 +1,4 @@
+package Exercice1;
 public class Main {
     public static void main(String[] args) {
         ContextePrix contextePrix = new ContextePrix(new ReductionAucune());

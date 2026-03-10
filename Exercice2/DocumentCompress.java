@@ -1,4 +1,4 @@
-package Atelier2;
+package Exercice2;
 
 public class DocumentCompress extends DocumentDecorator {
     public DocumentCompress(Document document) {

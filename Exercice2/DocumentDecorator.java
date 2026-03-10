@@ -1,4 +1,4 @@
-package Atelier2;
+package Exercice2;
 public class DocumentDecorator extends Document {
     protected Document document;
     public DocumentDecorator(Document document){
